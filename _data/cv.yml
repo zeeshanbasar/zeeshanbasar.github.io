@@ -1,0 +1,99 @@
+# CV content for work.html. Edit this file to update the work page.
+# Text fields may hold HTML. Write "&" as "&amp;".
+
+publications:
+  - authors: Sheikh Zeeshan Basar, Satadal Ghosh
+    title: Fuel-Optimal Powered Descent Guidance for Hazardous Terrain
+    url: https://doi.org/10.1016/j.ifacol.2023.10.647
+    venue: IFAC-PapersOnLine, vol. 56, no. 2, 2023, pp. 6018–6023.
+    links:
+      - label: Github
+        url: https://github.com/zeeshanbasar/ZEMZEVoptimalBarrier
+  - authors: Sheikh Zeeshan Basar, Satadal Ghosh
+    title: Robust Near-optimal Landing Guidance for Hazardous Terrain using Multiple Sliding Surfaces
+    url: https://doi.org/10.1016/j.asr.2025.01.060
+    venue: Advances in Space Research, vol. 75, no. 8, 2025, pp. 6001–6015.
+    links:
+      - label: Preprint
+        url: Robust_OTALG_Using_MSS_SZB_JASR_PostRevisions__arXiv_.pdf
+
+thesis:
+  - authors: Sheikh Zeeshan Basar
+    title: Near-Fuel-Optimal Guidance for Terrain-Avoided Planetary Landing
+    url: Sheikh Zeeshan Basar_Thesis_FINAL.pdf
+    venue: Indian Institute of Technology Madras. <i>Thesis, Master of Science by Research, Dept. of Aerospace Engineering, 2024.</i>
+
+experience:
+  - role: Powertrain Research Engineer
+    org: Honda R&amp;D Co., Ltd., Japan. Electrification Component SW Dev Dept.
+    dates: Mar 2025 – present.
+    text: >-
+      Conducted electrochemical impedance spectroscopy on Li-ion cells at several temperature, SOC and SOH levels,
+      and analysed the noisy data statistically. Identified cell model parameters with numerical optimization and
+      nonlinear modelling in MATLAB/Python. Currently developing an SOH-agnostic internal-temperature estimator that
+      needs no retuning.
+  - role: Graduate Research Scholar
+    org: IIT Madras, Chennai.
+    dates: Aug 2021 – Oct 2024.
+    text: >-
+      Developed fuel-optimal nonlinear guidance for autonomous landing in hazardous terrain, with terrain constraints
+      formulated as polynomial barrier functions. Designed a multiple-sliding-surface controller with practical
+      fixed-time stability. Evaluated robustness, fuel use and landing accuracy with Monte Carlo simulations in MATLAB.
+  - role: Early Bird Engineering Intern
+    org: Airbus India, Bangalore. Simulation and Physical Systems.
+    dates: Jun – Aug 2023.
+    text: >-
+      Developed a physics-based model of a pressure-reduction valve and simulated its open-loop response in Python.
+      Sized and selected COTS valves for PEM fuel-cell aerospace applications.
+
+projects:
+  - title: "ATLA: Adaptive Terrain-safe Landing Algorithm"
+    url: https://github.com/zeeshanbasar/atla_unity_implementation
+    text: >-
+      ATLA extends my thesis guidance law so that it updates the terrain barriers during descent. It detects peaks in
+      elevation data from a downward-facing camera (H-maxima) and builds new barriers from them. A Unity simulation
+      supplies the local elevation maps, and a Python backend computes guidance and propagates the vehicle state. In
+      large Monte Carlo runs on real Martian terrain (NASA HiRISE DTMs), ATLA was as robust and fuel-efficient as the
+      case with the terrain known in advance.
+  - title: Diffusion-Based Active Perception for Source Seeking
+    url: https://github.com/zeeshanbasar/DDPM-Source-Seeking
+    text: >-
+      A denoising diffusion model learns priors over scalar fields. With DDIM sampling, it rebuilds an unknown
+      environment from sparse local observations, and the agent uses this to find the source. On a field that changes
+      over time (Brownian updates), steering by the mean of the samples gave 25% lower localization error than
+      argmax-entropy. Argmax-entropy gave 10% lower final RMSE on the unknown field.
+  - title: Decentralized Particle Swarm Optimization
+    url: https://github.com/zeeshanbasar/DecentralizedPSO
+    text: >-
+      A decentralized particle swarm optimizer whose communication graph changes over time. I tested it on a
+      non-uniform magnetic field and on standard optimization benchmarks. In Monte Carlo runs, it kept the full-mesh
+      success rate of 86.7% and sent 62.9% fewer messages.
+  - title: Higher-order CBF for Obstacle Avoidance
+    url: https://github.com/zeeshanbasar/obstacle_avoidance_cbf
+    text: >-
+      A higher-order control barrier function for a 3-DOF fixed-wing UAV. It handles multiple static obstacles,
+      acceleration, bank and bank-rate limits, and noisy sampled measurements with dropouts. Monte Carlo simulations
+      test how robust the CBF is.
+
+skills:
+  - group: Aerospace guidance and planning
+    items: Pursuit and LOS guidance, proportional navigation-based guidance, optimal guidance, flight dynamics, spacecraft control
+  - group: Control and modelling
+    items: Optimal control, nonlinear control, sliding-mode control, fixed-time stability analysis, control barrier functions (CBF/HOCBF), MPC, state estimation, parameter estimation, system identification, sensor and measurement modelling
+  - group: Learning-based methods
+    items: PyTorch, diffusion models (DDPM), convolutional networks and object detection, reinforcement learning
+  - group: Optimization and numerical methods
+    items: Numerical optimization, CasADi, numerical simulation
+  - group: Simulation and robotics
+    items: Simulink, Unity, Webots
+  - group: Programming and tools
+    items: Python, MATLAB, C++, Git, Linux, LaTeX
+  - group: Engineering
+    items: SoCs (Raspberry Pi, Arduino), experimental design, data acquisition and processing, model validation, parameter estimation
+  - group: Languages
+    items: English (native), Hindi (native), Bengali (conversational), Japanese (conversational)
+
+teaching:
+  - text: >-
+      Teaching Assistant, IIT Madras: Principles of Guidance of Autonomous Vehicles (graduate) and Flight Dynamics I
+      (undergraduate), about 40 students each. I ran tutorials and doubt sessions, graded, and conducted vivas.
